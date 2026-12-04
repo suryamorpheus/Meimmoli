@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'text_reader_screen.dart';
 import 'object_detection_screen.dart';
+import 'color_currency_screen.dart';
 
 void main() {
   runApp(const MeimmoliApp());
@@ -76,7 +77,12 @@ class HomeScreen extends StatelessWidget {
               label: 'நிறம் மற்றும் பணம் (Color & Currency)',
               semanticHint: 'நிறங்கள் மற்றும் ரூபாய் நோட்டுகளை அறிய அழுத்தவும்',
               onPressed: () {
-                // அடுத்து இந்த அம்சத்தை உருவாக்கலாம்
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const ColorCurrencyScreen(),
+                  ),
+                );
               },
             ),
           ],
