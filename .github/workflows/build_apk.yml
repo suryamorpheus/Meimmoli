@@ -28,8 +28,10 @@ jobs:
       - name: Initialize Android platform files
         run: flutter create --platforms=android --project-name meimmoli .
 
-      - name: Add Camera and Internet permissions
+      - name: Update Android SDK versions and permissions
         run: |
+          sed -i 's/compileSdk = flutter.compileSdkVersion/compileSdk = 36/' android/app/build.gradle
+          sed -i 's/minSdk = flutter.minSdkVersion/minSdk = 24/' android/app/build.gradle
           sed -i 's/<application/<uses-permission android:name="android.permission.CAMERA" \/>\n    <uses-permission android:name="android.permission.INTERNET" \/>\n    <application/' android/app/src/main/AndroidManifest.xml
 
       - name: Install dependencies
