@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-voidmain() {
+void main() {
   runApp(const MeimmoliApp());
 }
 
@@ -11,6 +11,9 @@ class MeimmoliApp extends StatelessWidget {
   Widget build(BuildContext context) {
     return MaterialApp(
       title: 'Meimmoli',
+      themeMode: ThemeMode.system,
+      theme: ThemeData.light(),
+      darkTheme: ThemeData.dark(),
       home: Scaffold(
         body: Center(
           child: Text('மெய்ம்மொழி'),
@@ -19,4 +22,3 @@ class MeimmoliApp extends StatelessWidget {
     );
   }
 }
-
