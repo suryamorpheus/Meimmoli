@@ -26,7 +26,7 @@ jobs:
           channel: 'stable'
 
       - name: Initialize Android platform files
-        run: flutter create --platforms=android .
+        run: flutter create --platforms=android --project-name meimmoli .
 
       - name: Add Camera and Internet permissions
         run: |
