@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'text_reader_screen.dart';
+import 'object_detection_screen.dart';
 
 void main() {
   runApp(const MeimmoliApp());
@@ -60,7 +61,12 @@ class HomeScreen extends StatelessWidget {
               label: 'பொருளை அடையாளம் காண் (Object Detection)',
               semanticHint: 'சுற்றியுள்ள பொருட்களை கண்டறிய அழுத்தவும்',
               onPressed: () {
-                // அடுத்து இந்த அம்சத்தை உருவாக்கலாம்
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const ObjectDetectionScreen(),
+                  ),
+                );
               },
             ),
             const SizedBox(height: 24),
