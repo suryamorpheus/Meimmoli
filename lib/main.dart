@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'text_reader_screen.dart';
 
 void main() {
   runApp(const MeimmoliApp());
@@ -43,7 +44,14 @@ class HomeScreen extends StatelessWidget {
               icon: Icons.text_fields,
               label: 'உரையை வாசி (Text Reader)',
               semanticHint: 'கேமரா மூலம் எழுத்துக்களை வாசிக்க அழுத்தவும்',
-              onPressed: () {},
+              onPressed: () {
+                Navigator.push(
+                  context,
+                  MaterialPageRoute(
+                    builder: (context) => const TextReaderScreen(),
+                  ),
+                );
+              },
             ),
             const SizedBox(height: 24),
             _buildAccessibleButton(
@@ -51,7 +59,9 @@ class HomeScreen extends StatelessWidget {
               icon: Icons.camera_alt,
               label: 'பொருளை அடையாளம் காண் (Object Detection)',
               semanticHint: 'சுற்றியுள்ள பொருட்களை கண்டறிய அழுத்தவும்',
-              onPressed: () {},
+              onPressed: () {
+                // அடுத்து இந்த அம்சத்தை உருவாக்கலாம்
+              },
             ),
             const SizedBox(height: 24),
             _buildAccessibleButton(
@@ -59,7 +69,9 @@ class HomeScreen extends StatelessWidget {
               icon: Icons.color_lens,
               label: 'நிறம் மற்றும் பணம் (Color & Currency)',
               semanticHint: 'நிறங்கள் மற்றும் ரூபாய் நோட்டுகளை அறிய அழுத்தவும்',
-              onPressed: () {},
+              onPressed: () {
+                // அடுத்து இந்த அம்சத்தை உருவாக்கலாம்
+              },
             ),
           ],
         ),
